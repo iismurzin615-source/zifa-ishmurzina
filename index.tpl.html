@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ba">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Зифа Ишмурзина — электрон китап</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  try { var t = localStorage.getItem('zifa-theme'); if (t) document.documentElement.dataset.theme = t;
+        var f = localStorage.getItem('zifa-fs'); if (f) document.documentElement.style.setProperty('--fs', f + 'px'); } catch (e) {}
+</script>
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#biography" data-go="biography">Зифа Ишмурзина</a>
+  <nav class="nav" aria-label="Төп меню">
+    <a href="#biography" data-go="biography">Биография</a>
+    <a href="#intro" data-go="intro">Инеш һүҙ</a>
+    <a href="#contents" data-go="contents">Йөкмәтке</a>
+  </nav>
+  <div class="tools">
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Төн / көн режимы" title="Төн / көн режимы">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M4.9 19.1l1.7-1.7M17.4 6.6l1.7-1.7"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= БИОГРАФИЯ ================= -->
+  <section class="view" id="view-biography" data-view="biography">
+    <article class="sheet opening">
+      <div class="opening-grid">
+        <figure class="portrait">
+          <div class="portrait-frame">
+            <img src="assets/zifa.jpg" alt="Ишмурзина (Янбулатова) Зифа Зиннәт ҡыҙы" width="1100" height="1650">
+          </div>
+          <figcaption class="portrait-caption">Ишмурзина (Янбулатова) Зифа Зиннәт ҡыҙы</figcaption>
+        </figure>
+
+        <div class="opening-text">
+          <p class="kicker">Электрон китап</p>
+          <h1 class="author-name">Зифа Ишмурзина</h1>
+          <p class="author-sub">Ишмурзина (Янбулатова) Зифа Зиннәт ҡыҙы</p>
+          <div class="ornament" aria-hidden="true"><span></span><i>&#10086;</i><span></span></div>
+          <h2 class="section-title bio-title">Биография</h2>
+          <div class="bio" id="bio">
+{{BIO}}
+          </div>
+        </div>
+      </div>
+
+      <nav class="pager" aria-label="Биттәр">
+        <span class="pager-spacer"></span>
+        <span class="pager-num">I</span>
+        <a class="pager-link next" href="#intro" data-go="intro">Инеш һүҙ <span aria-hidden="true">&#8594;</span></a>
+      </nav>
+    </article>
+  </section>
+
+  <!-- ================= ИНЕШ ҺҮҘ ================= -->
+  <section class="view" id="view-intro" data-view="intro" hidden>
+    <article class="sheet intro">
+      <p class="kicker center">Авторҙан</p>
+      <h2 class="section-title center big">Инеш һүҙ</h2>
+      <div class="ornament" aria-hidden="true"><span></span><i>&#10086;</i><span></span></div>
+
+      <div class="placeholder-box">
+        <span class="badge">Өлгө &#183; урыны</span>
+        <p class="ph-main">Бында улы яҙған инеш һүҙ урынлашасаҡ.</p>
+        <p class="ph-note">Текст һуңыраҡ өҫтәләсәк.</p>
+      </div>
+
+      <nav class="pager" aria-label="Биттәр">
+        <a class="pager-link prev" href="#biography" data-go="biography"><span aria-hidden="true">&#8592;</span> Биография</a>
+        <span class="pager-num">II</span>
+        <a class="pager-link next" href="#contents" data-go="contents">Йөкмәтке <span aria-hidden="true">&#8594;</span></a>
+      </nav>
+    </article>
+  </section>
+
+  <!-- ================= ЙӨКМӘТКЕ ================= -->
+  <section class="view" id="view-contents" data-view="contents" hidden>
+    <article class="sheet contents">
+      <p class="kicker center">Китаптар</p>
+      <h2 class="section-title center big">Йөкмәтке</h2>
+      <div class="ornament" aria-hidden="true"><span></span><i>&#10086;</i><span></span></div>
+
+      <div class="book" id="book-1">
+        <div class="book-head">
+          <span class="book-no">I китап</span>
+          <h3 class="book-title">&#171;Бер ус тары ярмаһы&#187;</h3>
+          <span class="book-year">2014</span>
+        </div>
+        <div class="cards">
+          <a class="card" href="#story/b1s1" data-go="story/b1s1">
+            <div class="cover"><img src="assets/cover1.jpg" alt="" loading="lazy"><span class="cover-badge">Өлгө</span>
+              <div class="cover-text"><span class="cover-book">&#171;Бер ус тары ярмаһы&#187;</span><span class="cover-title">Хикәйә исеме (өлгө 1)</span></div></div>
+            <div class="card-meta"><span>1-се хикәйә</span><span class="card-go">Уҡырға &#8594;</span></div>
+          </a>
+          <a class="card" href="#story/b1s2" data-go="story/b1s2">
+            <div class="cover"><img src="assets/cover5.jpg" alt="" loading="lazy"><span class="cover-badge">Өлгө</span>
+              <div class="cover-text"><span class="cover-book">&#171;Бер ус тары ярмаһы&#187;</span><span class="cover-title">Хикәйә исеме (өлгө 2)</span></div></div>
+            <div class="card-meta"><span>2-се хикәйә</span><span class="card-go">Уҡырға &#8594;</span></div>
+          </a>
+          <a class="card" href="#story/b1s3" data-go="story/b1s3">
+            <div class="cover"><img src="assets/cover2.jpg" alt="" loading="lazy"><span class="cover-badge">Өлгө</span>
+              <div class="cover-text"><span class="cover-book">&#171;Бер ус тары ярмаһы&#187;</span><span class="cover-title">Хикәйә исеме (өлгө 3)</span></div></div>
+            <div class="card-meta"><span>3-сө хикәйә</span><span class="card-go">Уҡырға &#8594;</span></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="book" id="book-2">
+        <div class="book-head">
+          <span class="book-no">II китап</span>
+          <h3 class="book-title">&#171;Яҙмыш ҡуйынында&#187;</h3>
+          <span class="book-year">2026</span>
+        </div>
+        <div class="cards">
+          <a class="card" href="#story/b2s1" data-go="story/b2s1">
+            <div class="cover"><img src="assets/cover4.jpg" alt="" loading="lazy"><span class="cover-badge">Өлгө</span>
+              <div class="cover-text"><span class="cover-book">&#171;Яҙмыш ҡуйынында&#187;</span><span class="cover-title">Хикәйә исеме (өлгө 1)</span></div></div>
+            <div class="card-meta"><span>1-се хикәйә</span><span class="card-go">Уҡырға &#8594;</span></div>
+          </a>
+          <a class="card" href="#story/b2s2" data-go="story/b2s2">
+            <div class="cover"><img src="assets/cover6.jpg" alt="" loading="lazy"><span class="cover-badge">Өлгө</span>
+              <div class="cover-text"><span class="cover-book">&#171;Яҙмыш ҡуйынында&#187;</span><span class="cover-title">Хикәйә исеме (өлгө 2)</span></div></div>
+            <div class="card-meta"><span>2-се хикәйә</span><span class="card-go">Уҡырға &#8594;</span></div>
+          </a>
+          <a class="card" href="#story/b2s3" data-go="story/b2s3">
+            <div class="cover"><img src="assets/cover3.jpg" alt="" loading="lazy"><span class="cover-badge">Өлгө</span>
+              <div class="cover-text"><span class="cover-book">&#171;Яҙмыш ҡуйынында&#187;</span><span class="cover-title">Хикәйә исеме (өлгө 3)</span></div></div>
+            <div class="card-meta"><span>3-сө хикәйә</span><span class="card-go">Уҡырға &#8594;</span></div>
+          </a>
+        </div>
+      </div>
+
+      <nav class="pager" aria-label="Биттәр">
+        <a class="pager-link prev" href="#intro" data-go="intro"><span aria-hidden="true">&#8592;</span> Инеш һүҙ</a>
+        <span class="pager-num">III</span>
+        <span class="pager-spacer"></span>
+      </nav>
+    </article>
+  </section>
+
+  <!-- ================= УКЫУ ================= -->
+  <section class="view" id="view-story" data-view="story" hidden>
+    <article class="sheet reader">
+      <div class="reader-bar">
+        <a class="back-link" href="#contents" data-go="contents"><span aria-hidden="true">&#8592;</span> Йөкмәтке</a>
+        <div class="reader-tools">
+          <div class="fs" role="group" aria-label="Хәреф ҙурлығы">
+            <button type="button" id="fsDown" aria-label="Хәрефте бәләкәйләтергә">А&#8722;</button>
+            <span class="fs-label">Хәреф</span>
+            <button type="button" id="fsUp" aria-label="Хәрефте ҙурайтырға">А+</button>
+          </div>
+          <button class="icon-btn" id="themeBtn2" type="button" aria-label="Төн / көн режимы" title="Төн / көн режимы">
+            <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+            <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M4.9 19.1l1.7-1.7M17.4 6.6l1.7-1.7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <figure class="story-cover">
+        <img id="storyImg" src="assets/cover1.jpg" alt="">
+        <span class="cover-badge">Өлгө</span>
+        <figcaption class="story-cover-text">
+          <span class="cover-book" id="storyBook"></span>
+          <h2 class="story-title" id="storyTitle"></h2>
+        </figcaption>
+      </figure>
+
+      <div class="story-body" id="storyBody"></div>
+
+      <div class="page-nav" id="pageNav">
+        <button type="button" class="pg-btn" id="pgPrev"><span aria-hidden="true">&#8592;</span> Алдағы бит</button>
+        <span class="pg-ind" id="pgInd"></span>
+        <button type="button" class="pg-btn" id="pgNext">Киләһе бит <span aria-hidden="true">&#8594;</span></button>
+      </div>
+
+      <div class="ornament small" aria-hidden="true"><span></span><i>&#10086;</i><span></span></div>
+
+      <nav class="chapter-nav" aria-label="Бүлектәр">
+        <a class="ch-link prev" id="chPrev" href="#contents"><span class="ch-dir"><span aria-hidden="true">&#8592;</span> Алдағы бүлек</span><span class="ch-name"></span></a>
+        <a class="ch-link next" id="chNext" href="#contents"><span class="ch-dir">Киләһе бүлек <span aria-hidden="true">&#8594;</span></span><span class="ch-name"></span></a>
+      </nav>
+    </article>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="ornament small" aria-hidden="true"><span></span><i>&#10086;</i><span></span></div>
+  <p>Зифа Ишмурзина &#183; электрон китап</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
